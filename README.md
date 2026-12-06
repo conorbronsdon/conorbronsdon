@@ -53,6 +53,6 @@ More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=g
 
 Previously built developer ecosystems at [Modular](https://www.modular.com/) ([acquired by Qualcomm](https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular)), [Galileo](https://galileo.ai/) ([acquired by Cisco](https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo)) and LinearB, and before that was an enterprise consultant at Microsoft. I write pre-seed and seed angel checks into AI infrastructure, developer tools and robotics ([more](https://conorbronsdon.com/angel-investing?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)) and keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
 
-Away from that: Twilight Imperium, Age of Empires II, dancing, and a former chess nerd. I live in Tumwater, WA with my wife and our two cats.
+Away from that: Twilight Imperium, Age of Empires II, dancing, and a former chess nerd. I live in Tumwater, WA with my wife and our three cats.
 
 [Podcast](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) | [Newsletter](https://newsletter.chainofthought.show/) | [Writing](https://conorbronsdon.com/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) | [LinkedIn](https://www.linkedin.com/in/conorbronsdon/) | [X](https://x.com/conorbronsdon)
