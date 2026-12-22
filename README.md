@@ -12,7 +12,7 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 | --- | --- |
 | 🎙️ **Listen** | [Chain of Thought](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): new episodes weekly on [YouTube](https://www.youtube.com/@ChainOfThoughtAI), [Apple](https://podcasts.apple.com/us/podcast/chain-of-thought-ai-agents-infrastructure-engineering/id1776879655) and [Spotify](https://open.spotify.com/show/4axe6uydH3PT0Fy1jemjFT) |
 | 🔌 **Ask the show** | [chain-of-thought-podcast-mcp](https://github.com/conorbronsdon/chain-of-thought-podcast-mcp): search and cite every episode transcript from your agent. No login. |
-| ✍️ **Write like a human** | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) [![stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&label=%E2%98%85&labelColor=1b1712&color=2233ff)](https://github.com/conorbronsdon/avoid-ai-writing): audit and rewrite AI writing patterns |
+| ✍️ **Write like a human** | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) [![stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&label=%E2%98%85&labelColor=1b1712&color=2233ff)](https://github.com/conorbronsdon/avoid-ai-writing): audit and rewrite AI writing patterns, or [check a draft in your browser](https://chainofthought.show/ai-writing/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) |
 | 🧠 **Give agents memory** | [agent-context-os](https://github.com/conorbronsdon/agent-context-os): identity, decisions and handoffs in reviewable Markdown, shared across coding agents |
 
 ## Chain of Thought
@@ -23,7 +23,9 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 
 **Featured episode**
 
-<a href="https://chainofthought.show/podcast/86-cutting-a-1-27m-ci-bill-by-95-and-unlocking-multiplayer-ai-with-openclaw-chief-architect-v/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Latest Chain of Thought episode" src="assets/readme/latest-episode.png" width="560" /></a>
+<a href="https://chainofthought.show/podcast/86-cutting-a-1-27m-ci-bill-by-95-and-unlocking-multiplayer-ai-with-openclaw-chief-architect-v/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Featured episode 86: OpenClaw cut its CI bill 95%, with Vincent Koc" src="assets/readme/latest-episode.png" width="560" /></a>
+
+[See the newest episodes](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
 
 **Guests from**
 
