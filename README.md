@@ -13,20 +13,18 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 
 ## What I'm building
 
-<!-- projects:start -->
-| Project | What it does | Stars |
-| --- | --- | ---: |
-| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). | 7,119 |
-| [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. | 58 |
-| [gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) | Give an agent access to Google Workspace. | 14 |
-| [demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill) | Add a demo GIF to any README. | 10 |
-| [write-like-me](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. | 9 |
-| [context-drift](https://github.com/conorbronsdon/context-drift) | Catch copied facts, stale skills and oversized instruction files before your agents read them. | 4 |
-| [repo-audit](https://github.com/conorbronsdon/repo-audit) | For every claim that something is blocked or guaranteed, find the mechanism behind it and grade it. | 4 |
-| [tendmemory](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). | 2 |
-<!-- projects:end -->
+| Project | What it does |
+| --- | --- |
+| ✍️ **[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). |
+| 📬 **[substack-mcp](https://github.com/conorbronsdon/substack-mcp)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/substack-mcp?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. |
+| 🗂️ **[gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/gws-mcp-server?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/gws-mcp-server) | Give an agent access to Google Workspace. |
+| 🎬 **[demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/demo-gif-skill?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/demo-gif-skill) | Add a demo GIF to any README. |
+| 🗣️ **[write-like-me](https://github.com/conorbronsdon/write-like-me)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/write-like-me?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. |
+| 🧭 **[context-drift](https://github.com/conorbronsdon/context-drift)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/context-drift?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/context-drift) | Catch copied facts, stale skills and oversized instruction files before your agents read them. |
+| 🔍 **[repo-audit](https://github.com/conorbronsdon/repo-audit)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/repo-audit?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/repo-audit) | For every claim that something is blocked or guaranteed, find the mechanism behind it and grade it. |
+| 🌱 **[tendmemory](https://github.com/conorbronsdon/tendmemory)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/tendmemory?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). |
 
-More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): the podcast MCP servers, more agent skills, creator tools, archived Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
+More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): the podcast MCP servers, more agent skills, creator tools, Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
 
 ## Chain of Thought
 

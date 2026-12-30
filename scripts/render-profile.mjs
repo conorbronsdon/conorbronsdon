@@ -1,5 +1,4 @@
-// Renders data/profile.json into four SVGs (light and dark, desktop and mobile)
-// and the project table in README.md.
+// Renders data/profile.json into four SVGs: light and dark, desktop and mobile.
 // No dependencies. Run: node scripts/render-profile.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
 import { conversation, ridges } from './ridges.mjs';
@@ -132,13 +131,6 @@ function mobile(c) {
 		+ rule(20, 400, 1858, c) + text(20, 1902, 'Code merged into', 24, c.ink, { w: 900 }) + data.mergedInto.map((m, i) => mark(m, 62 + (i % 4) * 99, 1926 + Math.floor(i / 4) * 100, c)).join('')
 		+ text(20, 2176, data.handle, 16, c.accent, { w: 700 }) + text(400, 2176, `As of ${day(data.asOf, true)}`, 15, c.faint, { a: 'end' }) + '</g>'];
 }
-
-// The clickable list under the image. Stars come from the same data as the picture.
-const table = ['| Project | What it does | Stars |', '| --- | --- | ---: |', ...data.projects.map((p) => `| [${p.name}](https://github.com/conorbronsdon/${p.name}) | ${p.does} | ${n(p.stars)} |`)].join('\n');
-const readme = read('README.md').toString();
-const markers = /(<!-- projects:start -->)[\s\S]*?(<!-- projects:end -->)/;
-if (!markers.test(readme)) throw new Error('README.md is missing the projects markers');
-writeFileSync(new URL('README.md', root), readme.replace(markers, (_, open, close) => `${open}\n${table}\n${close}`));
 
 for (const [theme, c] of Object.entries(themes)) for (const [size, draw] of Object.entries({ desktop, mobile })) {
 	const [w, h, body] = draw(c);

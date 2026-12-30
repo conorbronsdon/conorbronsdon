@@ -552,47 +552,5 @@
       "cloudflare.svg",
       "Cloudflare"
     ]
-  ],
-  "projects": [
-    {
-      "name": "avoid-ai-writing",
-      "does": "Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp).",
-      "stars": 7119
-    },
-    {
-      "name": "substack-mcp",
-      "does": "Work on Substack drafts, Notes and analytics from an agent.",
-      "stars": 58
-    },
-    {
-      "name": "gws-mcp-server",
-      "does": "Give an agent access to Google Workspace.",
-      "stars": 14
-    },
-    {
-      "name": "demo-gif-skill",
-      "does": "Add a demo GIF to any README.",
-      "stars": 10
-    },
-    {
-      "name": "write-like-me",
-      "does": "Build a voice profile from your own writing, then check drafts against it.",
-      "stars": 9
-    },
-    {
-      "name": "context-drift",
-      "does": "Catch copied facts, stale skills and oversized instruction files before your agents read them.",
-      "stars": 4
-    },
-    {
-      "name": "repo-audit",
-      "does": "For every claim that something is blocked or guaranteed, find the mechanism behind it and grade it.",
-      "stars": 4
-    },
-    {
-      "name": "tendmemory",
-      "does": "Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/).",
-      "stars": 2
-    }
   ]
 }

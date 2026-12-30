@@ -5,7 +5,7 @@ import { addPoint, episodeDays, refresh } from './update-profile.mjs';
 
 const old = JSON.parse(readFileSync(new URL('../data/profile.json', import.meta.url), 'utf8'));
 const today = '2099-01-02';
-const named = [...new Set([...old.tools, ...old.projects].map((t) => t.name))];
+const named = old.tools.map((t) => t.name);
 const repos = named.map((name, i) => ({ name, stargazers_count: i ? 5 : old.stars.total, created_at: '2026-03-06T00:00:00Z', archived: false, fork: false }));
 const fork = { name: 'someone-elses-project', stargazers_count: 900, created_at: '2026-03-06T00:00:00Z', archived: false, fork: true };
 const item = (type, date) => `<item><pubDate>${date}</pubDate><itunes:episodeType>${type}</itunes:episodeType></item>`;

@@ -61,8 +61,6 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 		tool.stars = starsOf(tool.name);
 		tool.history = addPoint(tool.history, today, tool.stars);
 	}
-	for (const project of data.projects) project.stars = starsOf(project.name);
-	data.projects.sort((a, b) => b.stars - a.stars);
 
 	await Promise.all([
 		...data.tools.filter((t) => t.package).map((tool) => optional(`npm ${tool.package}`, async () => {
