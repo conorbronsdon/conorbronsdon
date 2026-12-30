@@ -32,7 +32,7 @@ New episodes weekly on [YouTube](https://www.youtube.com/@ChainOfThoughtAI), [Ap
 
 **Featured episode**
 
-<a href="https://chainofthought.show/podcast/86-cutting-a-1-27m-ci-bill-by-95-and-unlocking-multiplayer-ai-with-openclaw-chief-architect-v/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Featured episode 86: OpenClaw cut its CI bill 95%, with Vincent Koc" src="assets/readme/latest-episode.png" width="560" /></a>
+<a href="https://chainofthought.show/podcast/95-block-gave-ai-agents-their-own-identities-so-they-stop-posting-as-you-building-buzz-at-blo/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Featured episode 95: Block gave AI agents their own identities, with Wes Billman, Tyler Longwell and Alex Rosenzweig. Recorded in person at Block in San Francisco. Sponsored by Block." src="assets/readme/featured-episode.png" width="100%" /></a>
 
 [Browse all guests](https://chainofthought.show/guests/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [See the newest episodes](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
 
