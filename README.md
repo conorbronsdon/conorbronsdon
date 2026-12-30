@@ -1,35 +1,37 @@
-<a href="https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Chain of Thought" src="assets/readme/header.png" width="100%" /></a>
+<a href="https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme">
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/profile/mobile-dark.svg" />
+  <source media="(max-width: 620px)" srcset="assets/profile/mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/desktop-dark.svg" />
+  <img alt="Conor Bronsdon. I host Chain of Thought and build open-source tools for AI agents. The tools it lists are linked below." src="assets/profile/desktop-light.svg" width="100%" />
+</picture>
+</a>
 
-# Conor Bronsdon
+[Podcast](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [Newsletter](https://newsletter.chainofthought.show/) · [Builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [Writing](https://conorbronsdon.com/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [LinkedIn](https://www.linkedin.com/in/conorbronsdon/) · [X](https://x.com/conorbronsdon)
 
 I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme), a podcast where the people building AI infrastructure, agents and evals walk through what they're actually shipping. I also build open-source tools for people who work with AI agents. Most of them started as tooling for the show.
 
-<a href="https://github.com/conorbronsdon?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/conorbronsdon?style=flat&label=followers&labelColor=1b1712&color=2233ff" /></a>  Follow for new tools and what I learn maintaining them.
+## What I'm building
 
-## Start here
-
-| | |
+| Project | What it does |
 | --- | --- |
-| 🎙️ **Listen** | [Chain of Thought](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): new episodes weekly on [YouTube](https://www.youtube.com/@ChainOfThoughtAI), [Apple](https://podcasts.apple.com/us/podcast/chain-of-thought-ai-agents-infrastructure-engineering/id1776879655) and [Spotify](https://open.spotify.com/show/4axe6uydH3PT0Fy1jemjFT) |
-| 🔌 **Ask the show** | [chain-of-thought-podcast-mcp](https://github.com/conorbronsdon/chain-of-thought-podcast-mcp): search and cite every episode transcript from your agent. No login. |
-| ✍️ **Write like a human** | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) [![stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&label=%E2%98%85&labelColor=1b1712&color=2233ff)](https://github.com/conorbronsdon/avoid-ai-writing): audit and rewrite AI writing patterns, or [check a draft in your browser](https://chainofthought.show/ai-writing/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) |
-| 🧠 **Give agents memory** | [agent-context-os](https://github.com/conorbronsdon/agent-context-os): identity, decisions and handoffs in reviewable Markdown, shared across coding agents |
+| ✍️ **[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). |
+| 📬 **[substack-mcp](https://github.com/conorbronsdon/substack-mcp)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/substack-mcp?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. |
+| 🎬 **[demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/demo-gif-skill?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/demo-gif-skill) | Add a demo GIF to any README. |
+| 🗣️ **[write-like-me](https://github.com/conorbronsdon/write-like-me)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/write-like-me?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. |
+| 🌱 **[tendmemory](https://github.com/conorbronsdon/tendmemory)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/tendmemory?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). |
+
+More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): the podcast MCP servers, more agent skills, creator tools, Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
 
 ## Chain of Thought
 
-[![Episodes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.chainofthought.show%2Fdata.json&query=%24.episodes_published&label=episodes&labelColor=1b1712&color=2233ff)](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
-[![YouTube subscribers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.chainofthought.show%2Fdata.json&query=%24.youtube_subscribers&label=YouTube%20subscribers&labelColor=1b1712&color=2233ff)](https://www.youtube.com/@ChainOfThoughtAI)
-[![Newsletter subscribers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.chainofthought.show%2Fdata.json&query=%24.newsletter_subscribers&label=newsletter%20subscribers&labelColor=1b1712&color=2233ff)](https://newsletter.chainofthought.show/)
+New episodes weekly on [YouTube](https://www.youtube.com/@ChainOfThoughtAI), [Apple](https://podcasts.apple.com/us/podcast/chain-of-thought-ai-agents-infrastructure-engineering/id1776879655) and [Spotify](https://open.spotify.com/show/4axe6uydH3PT0Fy1jemjFT).
 
 **Featured episode**
 
-<a href="https://chainofthought.show/podcast/86-cutting-a-1-27m-ci-bill-by-95-and-unlocking-multiplayer-ai-with-openclaw-chief-architect-v/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Featured episode 86: OpenClaw cut its CI bill 95%, with Vincent Koc" src="assets/readme/latest-episode.png" width="560" /></a>
+<a href="https://chainofthought.show/podcast/95-block-gave-ai-agents-their-own-identities-so-they-stop-posting-as-you-building-buzz-at-blo/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Featured episode 95: Block gave AI agents their own identities, with Wes Billman, Tyler Longwell and Alex Rosenzweig. Recorded in person at Block in San Francisco." src="assets/readme/featured-episode.png" width="100%" /></a>
 
-[See the newest episodes](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
-
-**Guests from**
-
-<a href="https://chainofthought.show/guests/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Chain of Thought guests from OpenClaw, NVIDIA, Google DeepMind, Cisco, AMD, Databricks, MongoDB, Oracle, Thomson Reuters, Slack, Vercel, Block, Intercom and 18 more" src="assets/readme/guests.png" width="100%" /></a>
+[Browse all guests](https://chainofthought.show/guests/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [See the newest episodes](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
 
 The show's tooling is public too:
 
@@ -38,22 +40,6 @@ The show's tooling is public too:
 - Podcast analytics over MCP: [op3-mcp](https://github.com/conorbronsdon/op3-mcp), [apple-podcasts-mcp](https://github.com/conorbronsdon/apple-podcasts-mcp), [yt-analytics-mcp](https://github.com/conorbronsdon/yt-analytics-mcp), [gsc-mcp](https://github.com/conorbronsdon/gsc-mcp) and [podcastindex-mcp](https://github.com/conorbronsdon/podcastindex-mcp).
 - [postlint-mcp](https://github.com/conorbronsdon/postlint-mcp): check a social post against each platform's real character limits.
 
-## What I'm building
-
-| | Project | What it does |
-| --- | --- | --- |
-| Context & memory | [agent-context-os](https://github.com/conorbronsdon/agent-context-os) | Keep identity, projects, decisions and session handoffs in reviewable Markdown, shared across Claude Code, Codex and other coding agents. Backed by Git. |
-| | [tendmemory](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). |
-| | [agent-memory-kit](https://github.com/conorbronsdon/agent-memory-kit) | A read-only curator that finds rot and contradictions in agent memory and proposes evidence-cited diffs you review. |
-| Check & prove | [context-drift](https://github.com/conorbronsdon/context-drift) | Keep files your agents read true - copied-fact drift, stale vendored skills, and AGENTS.md / CLAUDE.md / MEMORY.md content past a runtime's load limit.  |
-| | [repo-audit](https://github.com/conorbronsdon/repo-audit) | For every claim that something is blocked or guaranteed, find the mechanism and grade it Enforced, Advisory or Guidance. |
-| Write & publish | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). |
-| | [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. |
-
-More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): MCP servers ([gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) and the podcast servers), agent skills, writing and creator tools, archived Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
-
 ## About me
 
 Previously built developer ecosystems at Modular, Galileo and LinearB. Now based in the Seattle area, where I also write small angel checks and get through a lot of fantasy and sci-fi. [More about me](https://conorbronsdon.com/about/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
-
-[Podcast](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) | [Newsletter](https://newsletter.chainofthought.show/) | [Writing](https://conorbronsdon.com/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) | [LinkedIn](https://www.linkedin.com/in/conorbronsdon/) | [X](https://x.com/conorbronsdon)

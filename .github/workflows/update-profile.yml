@@ -1,0 +1,45 @@
+name: Update profile
+
+# Refreshes the numbers and redraws the profile image. Public repositories get
+# free Actions minutes. For a different pace, change the cron line.
+on:
+  schedule:
+    - cron: '23 */6 * * *' # every six hours
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/**
+      - .github/workflows/update-profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-${{ github.ref }}
+
+jobs:
+  update:
+    if: github.repository == 'conorbronsdon/conorbronsdon' && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - run: node --test scripts/*.test.mjs
+      - name: Refresh numbers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/update-profile.mjs
+      - name: Redraw
+        run: node scripts/render-profile.mjs
+      - name: Commit if anything changed
+        run: |
+          git add data/profile.json assets/profile/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile stats"
+          git pull --rebase --quiet
+          git push
