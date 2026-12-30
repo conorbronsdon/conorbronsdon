@@ -95,11 +95,12 @@ export function timeline({ width, height, left, right, days, asOf, size = 15, la
 	out += `<path d="${Object.entries(perDay).map(([d, count]) => `M${f(at(d))} ${f(floor)}v${f(-(rows.merges - 4) * (0.35 + 0.65 * (count / most)))}`).join('')}" stroke="${c.merges}" stroke-width="${f(size * 0.27)}"/>`;
 
 	// Track names in the gutter, then the playhead over everything.
+	const roomy = left > size * 8;
 	if (left) {
 		out += `<rect width="${left - 4}" height="${height}" fill="${c.panel}"/>`;
-		const names = { stars: 'Stars', episodes: 'Episodes', repos: 'Repos', merges: left > size * 6 ? 'Merged PRs' : 'Merges' };
+		const names = { stars: 'Stars', episodes: 'Episodes', repos: 'Repos', merges: roomy ? 'Merged PRs' : 'Merges' };
 		for (const key of Object.keys(rows)) {
-			out += `<rect y="${f(tops[key])}" width="${left - 4}" height="${f(rows[key])}" fill="${c.row}"/>` + label(left - (left > size * 6 ? 18 : 12), tops[key] + rows[key] / 2 + size * 0.35, names[key], c.text, ' text-anchor="end" font-weight="500"');
+			out += `<rect y="${f(tops[key])}" width="${left - 4}" height="${f(rows[key])}" fill="${c.row}"/>` + label(left - (roomy ? 18 : 12), tops[key] + rows[key] / 2 + size * 0.35, names[key], c.text, ' text-anchor="end" font-weight="500"');
 		}
 	}
 	const day = new Date(now).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
