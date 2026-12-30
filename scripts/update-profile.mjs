@@ -55,14 +55,6 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 		return stars.get(name);
 	};
 
-	const merges = [];
-	for (let page = 1, found; page === 1 || merges.length < found.total_count; page++) {
-		const query = encodeURIComponent(`author:${USER} is:pr is:merged is:public -user:${USER} -user:Chain-of-Thought-Media merged:>=${isoDay(Date.parse(today) - 365 * DAY)}`);
-		found = await github(`/search/issues?q=${query}&per_page=100&page=${page}`);
-		if (!found.items?.length || found.incomplete_results) throw new Error('GitHub returned an incomplete pull request list');
-		merges.push(...found.items.map((pr) => pr.pull_request.merged_at.slice(0, 10)));
-	}
-
 	data.asOf = today;
 	data.stars = { total, repos: own.length, history: addPoint(old.stars.history, today, total) };
 	for (const tool of data.tools) {
@@ -71,11 +63,6 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 	}
 	for (const project of data.projects) project.stars = starsOf(project.name);
 	data.projects.sort((a, b) => b.stars - a.stars);
-	data.timeline.merges = merges.sort();
-	data.timeline.repos = own
-		.filter((r) => r.stargazers_count > 0 && !r.archived && !r.name.startsWith('.') && r.name !== USER && !data.hideRepos.includes(r.name))
-		.map((r) => ({ name: r.name, created: r.created_at.slice(0, 10), stars: r.stargazers_count }))
-		.sort((a, b) => a.created.localeCompare(b.created) || a.name.localeCompare(b.name));
 
 	await Promise.all([
 		...data.tools.filter((t) => t.package).map((tool) => optional(`npm ${tool.package}`, async () => {
@@ -87,7 +74,7 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 		optional('Podcast feed', async () => {
 			const days = episodeDays(await (await get(FEED)).text());
 			if (days.length < old.show.episodes) throw new Error(`Feed lists ${days.length} episodes, expected at least ${old.show.episodes}`);
-			data.timeline.episodes = days;
+			data.show.published = days;
 			data.show.episodes = days.length;
 		}),
 		optional('Show dashboard', async () => {
@@ -105,5 +92,5 @@ if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) 
 	const old = JSON.parse(readFileSync(path, 'utf8'));
 	const data = await refresh(old, { token: process.env.GH_TOKEN });
 	writeFileSync(path, `${JSON.stringify(data, null, 2)}\n`);
-	console.log(`${data.stars.total} stars across ${data.stars.repos} repositories, ${data.show.episodes} episodes, ${data.timeline.merges.length} merged pull requests`);
+	console.log(`${data.stars.total} stars across ${data.stars.repos} repositories, ${data.show.episodes} episodes`);
 }

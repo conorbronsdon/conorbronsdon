@@ -13,7 +13,6 @@ const feed = item('trailer', 'Tue, 01 Oct 2024 00:00:00 +0000') + item('full', '
 const answer = (overrides = {}) => async (url) => {
 	const body = Object.entries({
 		'/repos?': [...repos, fork],
-		'/search/': { total_count: 1, incomplete_results: false, items: [{ pull_request: { merged_at: '2098-12-31T09:00:00Z' } }] },
 		'npmjs': { downloads: 1234 },
 		'transistor': feed,
 		'dashboard': { youtube_subscribers: 4210, newsletter_subscribers: 1599 },
@@ -27,12 +26,10 @@ test('reads every source', async () => {
 	assert.equal(data.asOf, today);
 	assert.equal(data.stars.total, old.stars.total + 5 * (repos.length - 1));
 	assert.equal(data.stars.repos, repos.length, 'forks are not counted');
-	assert.ok(!data.timeline.repos.some((r) => r.name === fork.name));
 	assert.deepEqual(data.stars.history.at(-1), [today, data.stars.total]);
 	assert.equal(data.tools.find((t) => t.package).npm, 1234);
 	assert.equal(data.show.episodes, old.show.episodes + 1);
 	assert.equal(data.show.newsletter, '1,500+');
-	assert.deepEqual(data.timeline.merges, ['2098-12-31']);
 });
 
 test('keeps the last numbers when an optional source is down, and says so', async () => {
