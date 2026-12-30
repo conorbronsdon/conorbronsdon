@@ -1,10 +1,15 @@
-<a href="https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Chain of Thought" src="assets/readme/header.png" width="100%" /></a>
+<a href="https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme">
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/profile/mobile-dark.svg" />
+  <source media="(max-width: 620px)" srcset="assets/profile/mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/desktop-dark.svg" />
+  <img alt="Conor Bronsdon. I host Chain of Thought and build open-source tools for AI agents. The tools it lists are linked below." src="assets/profile/desktop-light.svg" width="100%" />
+</picture>
+</a>
 
-# Conor Bronsdon
+[Podcast](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [Newsletter](https://newsletter.chainofthought.show/) · [Builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [Writing](https://conorbronsdon.com/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [LinkedIn](https://www.linkedin.com/in/conorbronsdon/) · [X](https://x.com/conorbronsdon)
 
 I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme), a podcast where the people building AI infrastructure, agents and evals walk through what they're actually shipping. I also build open-source tools for people who work with AI agents. Most of them started as tooling for the show.
-
-<a href="https://github.com/conorbronsdon?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/conorbronsdon?style=flat&label=followers&labelColor=1b1712&color=2233ff" /></a>  Follow for new tools and what I learn maintaining them.
 
 ## Start here
 
@@ -16,10 +21,6 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 | 🧠 **Give agents memory** | [agent-context-os](https://github.com/conorbronsdon/agent-context-os): identity, decisions and handoffs in reviewable Markdown, shared across coding agents |
 
 ## Chain of Thought
-
-[![Episodes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.chainofthought.show%2Fdata.json&query=%24.episodes_published&label=episodes&labelColor=1b1712&color=2233ff)](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
-[![YouTube subscribers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.chainofthought.show%2Fdata.json&query=%24.youtube_subscribers&label=YouTube%20subscribers&labelColor=1b1712&color=2233ff)](https://www.youtube.com/@ChainOfThoughtAI)
-[![Newsletter subscribers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.chainofthought.show%2Fdata.json&query=%24.newsletter_subscribers&label=newsletter%20subscribers&labelColor=1b1712&color=2233ff)](https://newsletter.chainofthought.show/)
 
 **Featured episode**
 
@@ -50,10 +51,8 @@ The show's tooling is public too:
 | Write & publish | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). |
 | | [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. |
 
-More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): MCP servers ([gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) and the podcast servers), agent skills, writing and creator tools, archived Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
+More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): MCP servers ([gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) and the podcast servers), agent skills such as [demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill), writing and creator tools, archived Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
 
 ## About me
 
 Previously built developer ecosystems at Modular, Galileo and LinearB. Now based in the Seattle area, where I also write small angel checks and get through a lot of fantasy and sci-fi. [More about me](https://conorbronsdon.com/about/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
-
-[Podcast](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) | [Newsletter](https://newsletter.chainofthought.show/) | [Writing](https://conorbronsdon.com/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) | [LinkedIn](https://www.linkedin.com/in/conorbronsdon/) | [X](https://x.com/conorbronsdon)

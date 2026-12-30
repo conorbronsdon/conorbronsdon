@@ -1,0 +1,24 @@
+{
+  "asOf": "2026-12-29",
+  "name": "Conor Bronsdon",
+  "tagline": ["I host Chain of Thought and build", "open-source tools for AI agents."],
+  "stars": {
+    "total": 7345,
+    "repos": 65,
+    "history": [
+      ["2026-07-08", 2295], ["2026-07-13", 2393], ["2026-07-20", 2564], ["2026-08-01", 2823],
+      ["2026-08-10", 2992], ["2026-08-21", 3291], ["2026-09-07", 4316], ["2026-09-14", 4530],
+      ["2026-10-05", 5046], ["2026-10-26", 5441], ["2026-11-02", 5572], ["2026-11-30", 6658],
+      ["2026-12-12", 6907], ["2026-12-19", 7038], ["2026-12-23", 7126], ["2026-12-29", 7345]
+    ]
+  },
+  "show": { "episodes": 96, "guests": 103, "companies": 84, "youtube": "3,130", "newsletter": "1,400+" },
+  "tools": [
+    { "name": "avoid-ai-writing", "does": "Find and rewrite AI writing patterns", "stars": 7104, "npm": 29769 },
+    { "name": "substack-mcp", "does": "Draft and measure Substack from an agent", "stars": 58, "npm": 11249 },
+    { "name": "gws-mcp-server", "does": "Google Workspace for agents", "stars": 14, "npm": 2207 },
+    { "name": "agent-context-os", "does": "Shared memory in reviewable Markdown", "stars": 36, "npm": null },
+    { "name": "demo-gif-skill", "does": "Add a demo GIF to any README", "stars": 10, "npm": null }
+  ],
+  "mergedInto": ["Svix", "PinePods", "AGNTCY Directory", "CSpell", "Arize Phoenix", "FastMCP"]
+}
