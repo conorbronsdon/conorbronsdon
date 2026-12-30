@@ -26,11 +26,7 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 
 <a href="https://chainofthought.show/podcast/86-cutting-a-1-27m-ci-bill-by-95-and-unlocking-multiplayer-ai-with-openclaw-chief-architect-v/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Featured episode 86: OpenClaw cut its CI bill 95%, with Vincent Koc" src="assets/readme/latest-episode.png" width="560" /></a>
 
-[See the newest episodes](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
-
-**Guests from**
-
-<a href="https://chainofthought.show/guests/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme"><img alt="Chain of Thought guests from OpenClaw, NVIDIA, Google DeepMind, Cisco, AMD, Databricks, MongoDB, Oracle, Thomson Reuters, Slack, Vercel, Block, Intercom and 18 more" src="assets/readme/guests.png" width="100%" /></a>
+[Browse all guests](https://chainofthought.show/guests/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) · [See the newest episodes](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme)
 
 The show's tooling is public too:
 
