@@ -117,7 +117,7 @@ function mobile(c) {
 		const meta = `${n(t.stars)} stars${t.npm ? ` · ${n(t.npm)} npm` : ''}`;
 		return rule(20, 400, y - 12, c) + icon(t.icon, 20, y + 6, c) + text(74, y + 15, t.name, 18, c.ink, { w: 700 }) + text(74, y + 36, t.does, 15, c.faint) + text(74, y + 58, meta, 15, c.ink, { w: 700 }) + spark(t.history, 322, y + 42, 72, c);
 	}).join('');
-	return [420, 2294, header(420, 530, 262, { left: 0, right: 384, days: 120, size: 14 })
+	return [420, 2294, header(420, 530, 262, { left: 92, right: 384, days: 120, size: 14, lanes: 2 })
 		+ text(19, 62, data.name, 50, stage.ink, { w: 900, ls: -1.2 }) + data.tagline.map((l, i) => text(21, 98 + i * 26, l, 20, stage.soft)).join('') + stack(32, 150, 40, 78)
 		+ '<g transform="translate(0 90)">' + text(20, 486, `GitHub stars across ${data.stars.repos} repositories`, 17, c.soft) + text(18, 545, n(data.stars.total), 64, c.ink, { w: 900, ls: -1.5 }) + text(202, 524, gain, 19, c.up, { w: 700 }) + text(202, 545, `since ${day(prior[0])}`, 15, c.faint)
 		+ chart(20, 566, 374, 58, c) + text(20, 688, 'Tools people use', 25, c.ink, { w: 900 }) + rows + showCard(16, 1148, 388, 450)

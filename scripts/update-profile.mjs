@@ -46,8 +46,9 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 		if (!Array.isArray(batch)) throw new Error('GitHub returned an unexpected repository list');
 		repos.push(...batch);
 	}
-	const stars = new Map(repos.map((r) => [r.name, r.stargazers_count]));
-	const total = repos.reduce((sum, r) => sum + r.stargazers_count, 0);
+	const own = repos.filter((r) => !r.fork); // forks are other people's projects
+	const stars = new Map(own.map((r) => [r.name, r.stargazers_count]));
+	const total = own.reduce((sum, r) => sum + r.stargazers_count, 0);
 	if (!Number.isInteger(total) || total < old.stars.total * 0.9) throw new Error(`Star total looks wrong: ${total} against ${old.stars.total}`);
 	const starsOf = (name) => {
 		if (!stars.has(name)) throw new Error(`${name} is not among the public repositories. Renamed?`);
@@ -63,7 +64,7 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 	}
 
 	data.asOf = today;
-	data.stars = { total, repos: repos.length, history: addPoint(old.stars.history, today, total) };
+	data.stars = { total, repos: own.length, history: addPoint(old.stars.history, today, total) };
 	for (const tool of data.tools) {
 		tool.stars = starsOf(tool.name);
 		tool.history = addPoint(tool.history, today, tool.stars);
@@ -71,8 +72,8 @@ export async function refresh(old, { fetcher = fetch, token = '', today = isoDay
 	for (const project of data.projects) project.stars = starsOf(project.name);
 	data.projects.sort((a, b) => b.stars - a.stars);
 	data.timeline.merges = merges.sort();
-	data.timeline.repos = repos
-		.filter((r) => r.stargazers_count > 0 && !r.archived && !r.fork && !r.name.startsWith('.') && r.name !== USER && !data.hideRepos.includes(r.name))
+	data.timeline.repos = own
+		.filter((r) => r.stargazers_count > 0 && !r.archived && !r.name.startsWith('.') && r.name !== USER && !data.hideRepos.includes(r.name))
 		.map((r) => ({ name: r.name, created: r.created_at.slice(0, 10), stars: r.stargazers_count }))
 		.sort((a, b) => a.created.localeCompare(b.created) || a.name.localeCompare(b.name));
 

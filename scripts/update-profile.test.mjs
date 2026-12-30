@@ -7,11 +7,12 @@ const old = JSON.parse(readFileSync(new URL('../data/profile.json', import.meta.
 const today = '2099-01-02';
 const named = [...new Set([...old.tools, ...old.projects].map((t) => t.name))];
 const repos = named.map((name, i) => ({ name, stargazers_count: i ? 5 : old.stars.total, created_at: '2026-03-06T00:00:00Z', archived: false, fork: false }));
+const fork = { name: 'someone-elses-project', stargazers_count: 900, created_at: '2026-03-06T00:00:00Z', archived: false, fork: true };
 const item = (type, date) => `<item><pubDate>${date}</pubDate><itunes:episodeType>${type}</itunes:episodeType></item>`;
 const feed = item('trailer', 'Tue, 01 Oct 2024 00:00:00 +0000') + item('full', 'Wed, 16 Dec 2026 10:15:36 -0800').repeat(old.show.episodes + 1);
 const answer = (overrides = {}) => async (url) => {
 	const body = Object.entries({
-		'/repos?': repos,
+		'/repos?': [...repos, fork],
 		'/search/': { total_count: 1, incomplete_results: false, items: [{ pull_request: { merged_at: '2098-12-31T09:00:00Z' } }] },
 		'npmjs': { downloads: 1234 },
 		'transistor': feed,
@@ -25,6 +26,8 @@ test('reads every source', async () => {
 	const data = await refresh(old, { fetcher: answer(), today });
 	assert.equal(data.asOf, today);
 	assert.equal(data.stars.total, old.stars.total + 5 * (repos.length - 1));
+	assert.equal(data.stars.repos, repos.length, 'forks are not counted');
+	assert.ok(!data.timeline.repos.some((r) => r.name === fork.name));
 	assert.deepEqual(data.stars.history.at(-1), [today, data.stars.total]);
 	assert.equal(data.tools.find((t) => t.package).npm, 1234);
 	assert.equal(data.show.episodes, old.show.episodes + 1);
