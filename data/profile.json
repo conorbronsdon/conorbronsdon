@@ -6,8 +6,8 @@
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7376,
-    "repos": 215,
+    "total": 7365,
+    "repos": 65,
     "history": [
       [
         "2026-07-08",
@@ -75,7 +75,7 @@
       ],
       [
         "2026-12-30",
-        7376
+        7365
       ]
     ]
   },
@@ -825,7 +825,7 @@
       {
         "name": "awesome-blood",
         "created": "2026-12-29",
-        "stars": 1
+        "stars": 2
       }
     ]
   },
