@@ -16,11 +16,11 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 <!-- projects:start -->
 | Project | What it does | Stars |
 | --- | --- | ---: |
-| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). | 7,104 |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). | 7,119 |
 | [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. | 58 |
 | [gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) | Give an agent access to Google Workspace. | 14 |
 | [demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill) | Add a demo GIF to any README. | 10 |
-| [write-like-me](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. | 7 |
+| [write-like-me](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. | 9 |
 | [context-drift](https://github.com/conorbronsdon/context-drift) | Catch copied facts, stale skills and oversized instruction files before your agents read them. | 4 |
 | [repo-audit](https://github.com/conorbronsdon/repo-audit) | For every claim that something is blocked or guaranteed, find the mechanism behind it and grade it. | 4 |
 | [tendmemory](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). | 2 |

@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "name": "Conor Bronsdon",
   "tagline": [
     "I host Chain of Thought and build",
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7345,
-    "repos": 65,
+    "total": 7376,
+    "repos": 215,
     "history": [
       [
         "2026-07-08",
@@ -72,6 +72,10 @@
       [
         "2026-12-29",
         7345
+      ],
+      [
+        "2026-12-30",
+        7376
       ]
     ]
   },
@@ -86,8 +90,8 @@
     {
       "name": "avoid-ai-writing",
       "does": "Find and rewrite AI writing patterns",
-      "stars": 7104,
-      "npm": 29769,
+      "stars": 7119,
+      "npm": 29882,
       "icon": "pen",
       "history": [
         [
@@ -141,6 +145,10 @@
         [
           "2026-12-29",
           7104
+        ],
+        [
+          "2026-12-30",
+          7119
         ]
       ],
       "package": "avoid-ai-writing-detector"
@@ -149,7 +157,7 @@
       "name": "substack-mcp",
       "does": "Draft and measure Substack from an agent",
       "stars": 58,
-      "npm": 11249,
+      "npm": 11235,
       "icon": "mail",
       "history": [
         [
@@ -203,6 +211,10 @@
         [
           "2026-12-29",
           58
+        ],
+        [
+          "2026-12-30",
+          58
         ]
       ],
       "package": "@conorbronsdon/substack-mcp"
@@ -211,7 +223,7 @@
       "name": "gws-mcp-server",
       "does": "Google Workspace for agents",
       "stars": 14,
-      "npm": 2207,
+      "npm": 2206,
       "icon": "grid",
       "history": [
         [
@@ -264,6 +276,10 @@
         ],
         [
           "2026-12-29",
+          14
+        ],
+        [
+          "2026-12-30",
           14
         ]
       ],
@@ -327,13 +343,17 @@
         [
           "2026-12-29",
           10
+        ],
+        [
+          "2026-12-30",
+          10
         ]
       ]
     },
     {
       "name": "write-like-me",
       "does": "Teach an agent your writing habits",
-      "stars": 7,
+      "stars": 9,
       "icon": "layers",
       "history": [
         [
@@ -355,6 +375,10 @@
         [
           "2026-12-29",
           7
+        ],
+        [
+          "2026-12-30",
+          9
         ]
       ]
     }
@@ -505,28 +529,6 @@
       "2026-12-29"
     ],
     "merges": [
-      "2024-10-12",
-      "2025-04-17",
-      "2025-05-02",
-      "2025-05-02",
-      "2025-05-05",
-      "2025-05-08",
-      "2025-06-05",
-      "2025-06-06",
-      "2025-06-06",
-      "2025-06-06",
-      "2025-06-11",
-      "2025-06-17",
-      "2025-06-20",
-      "2025-06-20",
-      "2025-06-26",
-      "2025-08-11",
-      "2025-08-12",
-      "2025-08-14",
-      "2025-08-28",
-      "2025-11-10",
-      "2025-11-11",
-      "2025-11-15",
       "2026-02-16",
       "2026-02-26",
       "2026-03-03",
@@ -683,7 +685,7 @@
       {
         "name": "avoid-ai-writing",
         "created": "2026-03-06",
-        "stars": 7104
+        "stars": 7119
       },
       {
         "name": "gws-mcp-server",
@@ -698,7 +700,7 @@
       {
         "name": "track-finder",
         "created": "2026-03-22",
-        "stars": 3
+        "stars": 4
       },
       {
         "name": "agent-skills",
@@ -793,7 +795,7 @@
       {
         "name": "write-like-me",
         "created": "2026-11-05",
-        "stars": 7
+        "stars": 9
       },
       {
         "name": "backlink-ledger",
@@ -813,7 +815,7 @@
       {
         "name": "opensnow-mcp",
         "created": "2026-12-27",
-        "stars": 1
+        "stars": 2
       },
       {
         "name": "blood-cut-clock",
@@ -859,7 +861,7 @@
     {
       "name": "avoid-ai-writing",
       "does": "Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp).",
-      "stars": 7104
+      "stars": 7119
     },
     {
       "name": "substack-mcp",
@@ -879,7 +881,7 @@
     {
       "name": "write-like-me",
       "does": "Build a voice profile from your own writing, then check drafts against it.",
-      "stars": 7
+      "stars": 9
     },
     {
       "name": "context-drift",
