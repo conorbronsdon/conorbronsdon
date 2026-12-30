@@ -1,7 +1,8 @@
-// Renders data/profile.json into four SVGs: light and dark, desktop and mobile.
+// Renders data/profile.json into four SVGs (light and dark, desktop and mobile)
+// and the project table in README.md.
 // No dependencies. Run: node scripts/render-profile.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
-import { conversation, ridges } from './ridges.mjs';
+import { timeline } from './timeline.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = (path) => readFileSync(new URL(path, root));
@@ -58,18 +59,17 @@ function chart(x, y, w, h, c) {
 }
 
 const prior = data.stars.history.findLast(([d]) => Date.parse(data.asOf) - Date.parse(d) >= 28 * 864e5);
+// Episodes in each of the last nine quarters, oldest first.
+const quarter = (iso) => +iso.slice(0, 4) * 4 + Math.floor((+iso.slice(5, 7) - 1) / 3);
+const quarters = Array.from({ length: 9 }, (_, i) => data.timeline.episodes.filter((d) => quarter(d) === quarter(data.asOf) - 8 + i).length);
 const gain = `+${n(data.stars.total - prior[1])}`;
 
-// The scene: a low yellow moon, host and guest talking in front of it, waveform mountains around them.
-function scene(w, h, c, { cx, cy, r, scale, floor, top, peaks, lines, veil }) {
-	const at = cx / w;
-	const rows = ridges({ width: w, top, bottom: h - 6, lines, peaks, stage: [at, (r * 1.15) / w], far: '#e2574f', near: stage.yellow, sky: '#7d1524', ground: '#1f040d' });
-	const split = rows.findIndex((_, i) => top + (h - 6 - top) * (i / (rows.length - 1)) ** 1.15 >= floor);
-	const edge = ridges({ width: w, top: h - 5, bottom: h - 4, lines: 2, peaks: [], far: stage.yellow, near: stage.yellow, sky: c.paper, ground: c.paper })[0].replace(/<path[^>]*fill="none"[^>]*>/, '');
-	return `<rect width="${w}" height="${h + 20}" fill="url(#stage)"/>`
-		+ `<circle cx="${cx}" cy="${cy}" r="${r * 2.1}" fill="url(#glow)"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#moon)"/>`
-		+ rows.slice(0, split).join('') + `<g transform="translate(${cx} ${floor + 2}) scale(${scale})">${conversation({ ink: '#2a0612', hostChair: '#c8481d', guestChair: '#fff7ee' })}</g>` + rows.slice(split).join('') + (veil ? `<rect width="${w * 0.5}" height="${h}" fill="url(#veil)"/>` : '') + edge;
+// The header: name and stack on the panel, then the edit. Tracks come from data.timeline.
+function header(w, h, y, o) {
+	const colors = { panel: '#1d040c', row: '#2c0914', line: '#5a2430', text: stage.ink, faint: '#d9b3a8', playhead: stage.yellow, onPlayhead: '#1d040c', episodes: ['#b3243a', '#8f1a2d'], repos: ['#ff8a4c', '#ffb37a', '#f4d9c6'], onRepo: '#2a0612', merges: '#ffd84d' };
+	return `<rect width="${w}" height="${h}" fill="url(#stage)"/><svg y="${y}" width="${w}" height="${h - y}" viewBox="0 0 ${w} ${h - y}">${timeline({ width: w, height: h - y, asOf: data.asOf, ...data.timeline, colors, ...o })}</svg>`;
 }
+const stack = (x, y, size, step) => data.stack.map(([file, name], i) => image(embed(`assets/profile/stack/${file}`), x + i * step, y, size, size) + text(x + i * step + size / 2, y + size + 22, name, 15, stage.soft, { a: 'middle' })).join('');
 
 function logoCell(name, x, y, w, h, c) {
 	const href = embed(`assets/profile/guests/${name}.svg`);
@@ -82,16 +82,15 @@ const mark = ([file, name], x, y, c) => (c.chip ? `<rect x="${x - 26}" y="${y}" 
 function showCard(x, y, w, h) {
 	const s = data.show;
 	const g = (h - 450) / 5; // spare height, shared between the card's sections
-	const peak = Math.max(...s.quarters);
+	const peak = Math.max(...quarters);
 	const bw = (w - 56 - 8 * 6) / 9;
 	const facts = [[n(s.guests), 'guests'], [n(s.companies), 'companies'], [s.youtube, 'on YouTube'], [s.newsletter, 'newsletter']];
 	return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="url(#card)"/>` + image(embed('assets/profile/cot-logo.svg'), x + 28, y + 30, w - 56, (w - 56) * 0.1515)
 		+ text(x + 26, y + 158 + g, n(s.episodes), 84, stage.yellow, { w: 900, ls: -2 }) + text(x + 136, y + 134 + g, 'episodes', 19, stage.ink, { w: 700 }) + text(x + 136, y + 156 + g, 'since Nov 2024', 15, stage.soft)
-		+ s.quarters.map((v, i) => { const bh = (v / peak) * (58 + g * 1.4); return `<rect x="${(x + 28 + i * (bw + 6)).toFixed(1)}" y="${(y + 246 + g * 3 - bh).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${stage.yellow}" opacity="${i === 8 ? 1 : 0.5}"/>`; }).join('')
-		+ text(x + 28, y + 272 + g * 3, 'Episodes each quarter', 14, stage.soft) + text(x + w - 28, y + 272 + g * 3, `${s.quarters.at(-1)} this quarter`, 14, stage.ink, { a: 'end', w: 700 })
+		+ quarters.map((v, i) => { const bh = (v / peak) * (58 + g * 1.4); return `<rect x="${(x + 28 + i * (bw + 6)).toFixed(1)}" y="${(y + 246 + g * 3 - bh).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${stage.yellow}" opacity="${i === 8 ? 1 : 0.5}"/>`; }).join('')
+		+ text(x + 28, y + 272 + g * 3, 'Episodes each quarter', 14, stage.soft) + text(x + w - 28, y + 272 + g * 3, `${quarters.at(-1)} this quarter`, 14, stage.ink, { a: 'end', w: 700 })
 		+ facts.map(([v, l], i) => { const [fx, fy] = [x + 28 + (i % 2) * (w / 2 - 14), y + 334 + g * 4 + Math.floor(i / 2) * (72 + g * 0.4)]; return text(fx, fy, v, 32, stage.ink, { w: 900, ls: -0.5 }) + text(fx, fy + 22, l, 15, stage.soft); }).join('');
 }
-const title = (x, y, size) => text(x, y, 'Conor', size, stage.ink, { w: 900, ls: -size / 40 }) + text(x, y + size * 0.96, 'Bronsdon', size, stage.ink, { w: 900, ls: -size / 40 });
 
 function desktop(c) {
 	const rows = data.tools.map((t, i) => {
@@ -99,9 +98,9 @@ function desktop(c) {
 		return rule(44, 700, y - 12, c) + icon(t.icon, 44, y, c) + text(100, y + 17, t.name, 19, c.ink, { w: 700 }) + text(100, y + 38, t.does, 15, c.faint)
 			+ spark(t.history, 424, y + 10, 84, c) + text(596, y + 27, n(t.stars), 20, c.ink, { w: 700, a: 'end' }) + (t.npm ? text(700, y + 27, n(t.npm), 20, c.ink, { w: 700, a: 'end' }) : '');
 	}).join('');
-	return [1120, 1330, scene(1120, 372, c, { cx: 800, cy: 172, r: 112, scale: 1.3, floor: 236, top: 184, veil: true, lines: 25, peaks: [[0.51, 0.07, 96], [0.95, 0.09, 128]] })
-		+ title(44, 98, 72) + data.tagline.map((l, i) => text(46, 208 + i * 30, l, 23, stage.soft)).join('')
-		+ text(44, 424, `GitHub stars across ${data.stars.repos} repositories`, 18, c.soft) + text(41, 494, n(data.stars.total), 78, c.ink, { w: 900, ls: -2 })
+	return [1120, 1392, header(1120, 434, 176, { left: 132, right: 1066, days: 300 })
+		+ text(41, 88, data.name, 66, stage.ink, { w: 900, ls: -1.6 }) + data.tagline.map((l, i) => text(44, 122 + i * 27, l, 21, stage.soft)).join('') + stack(676, 48, 50, 88)
+		+ '<g transform="translate(0 62)">' + text(44, 424, `GitHub stars across ${data.stars.repos} repositories`, 18, c.soft) + text(41, 494, n(data.stars.total), 78, c.ink, { w: 900, ls: -2 })
 		+ text(262, 470, gain, 22, c.up, { w: 700 }) + text(262, 493, `since ${day(prior[0])}`, 16, c.faint) + chart(404, 418, 290, 80, c)
 		+ text(44, 610, 'Tools people use', 28, c.ink, { w: 900, ls: -0.4 }) + text(596, 610, 'Stars', 15, c.faint, { a: 'end' }) + text(700, 610, 'npm, 30 days', 15, c.faint, { a: 'end' }) + rows
 		+ showCard(748, 404, 328, 566) + rule(44, 1076, 1016, c)
@@ -109,7 +108,7 @@ function desktop(c) {
 		+ data.guests.map((g, i) => logoCell(g, 44 + (i % 3) * 163, 1088 + Math.floor(i / 3) * 60, 150, 46, c)).join('')
 		+ `<path d="M560 1044V1262" stroke="${c.line}"/>` + text(600, 1064, 'Code merged into', 24, c.ink, { w: 900, ls: -0.3 })
 		+ data.mergedInto.map((m, i) => mark(m, 648 + (i % 4) * 126, 1084 + Math.floor(i / 4) * 94, c)).join('')
-		+ text(44, 1306, data.handle, 16, c.accent, { w: 700 }) + text(1076, 1306, `As of ${day(data.asOf, true)}`, 15, c.faint, { a: 'end' })];
+		+ text(44, 1306, data.handle, 16, c.accent, { w: 700 }) + text(1076, 1306, `As of ${day(data.asOf, true)}`, 15, c.faint, { a: 'end' }) + '</g>'];
 }
 
 function mobile(c) {
@@ -118,26 +117,30 @@ function mobile(c) {
 		const meta = `${n(t.stars)} stars${t.npm ? ` · ${n(t.npm)} npm` : ''}`;
 		return rule(20, 400, y - 12, c) + icon(t.icon, 20, y + 6, c) + text(74, y + 15, t.name, 18, c.ink, { w: 700 }) + text(74, y + 36, t.does, 15, c.faint) + text(74, y + 58, meta, 15, c.ink, { w: 700 }) + spark(t.history, 322, y + 42, 72, c);
 	}).join('');
-	return [420, 2204, scene(420, 440, c, { cx: 252, cy: 288, r: 82, scale: 0.9, floor: 328, top: 286, lines: 20, peaks: [[0.13, 0.13, 74], [0.96, 0.12, 96]] })
-		+ title(20, 72, 62) + data.tagline.map((l, i) => text(21, 166 + i * 26, l, 20, stage.soft)).join('')
-		+ text(20, 486, `GitHub stars across ${data.stars.repos} repositories`, 17, c.soft) + text(18, 545, n(data.stars.total), 64, c.ink, { w: 900, ls: -1.5 }) + text(202, 524, gain, 19, c.up, { w: 700 }) + text(202, 545, `since ${day(prior[0])}`, 15, c.faint)
+	return [420, 2294, header(420, 530, 262, { left: 0, right: 384, days: 120, size: 14 })
+		+ text(19, 62, data.name, 50, stage.ink, { w: 900, ls: -1.2 }) + data.tagline.map((l, i) => text(21, 98 + i * 26, l, 20, stage.soft)).join('') + stack(32, 150, 40, 78)
+		+ '<g transform="translate(0 90)">' + text(20, 486, `GitHub stars across ${data.stars.repos} repositories`, 17, c.soft) + text(18, 545, n(data.stars.total), 64, c.ink, { w: 900, ls: -1.5 }) + text(202, 524, gain, 19, c.up, { w: 700 }) + text(202, 545, `since ${day(prior[0])}`, 15, c.faint)
 		+ chart(20, 566, 374, 58, c) + text(20, 688, 'Tools people use', 25, c.ink, { w: 900 }) + rows + showCard(16, 1148, 388, 450)
 		+ text(20, 1640, 'Guests from', 24, c.ink, { w: 900 }) + text(400, 1640, `and ${data.show.companies - data.guests.length} more`, 15, c.faint, { a: 'end' })
 		+ data.guests.map((g, i) => logoCell(g, 16 + (i % 3) * 131, 1662 + Math.floor(i / 3) * 58, 122, 46, c)).join('')
 		+ rule(20, 400, 1858, c) + text(20, 1902, 'Code merged into', 24, c.ink, { w: 900 }) + data.mergedInto.map((m, i) => mark(m, 62 + (i % 4) * 99, 1926 + Math.floor(i / 4) * 100, c)).join('')
-		+ text(20, 2176, data.handle, 16, c.accent, { w: 700 }) + text(400, 2176, `As of ${day(data.asOf, true)}`, 15, c.faint, { a: 'end' })];
+		+ text(20, 2176, data.handle, 16, c.accent, { w: 700 }) + text(400, 2176, `As of ${day(data.asOf, true)}`, 15, c.faint, { a: 'end' }) + '</g>'];
 }
+
+// The clickable list under the image. Stars come from the same data as the picture.
+const table = ['| Project | What it does | Stars |', '| --- | --- | ---: |', ...data.projects.map((p) => `| [${p.name}](https://github.com/conorbronsdon/${p.name}) | ${p.does} | ${n(p.stars)} |`)].join('\n');
+const readme = read('README.md').toString();
+const markers = /(<!-- projects:start -->)[\s\S]*?(<!-- projects:end -->)/;
+if (!markers.test(readme)) throw new Error('README.md is missing the projects markers');
+writeFileSync(new URL('README.md', root), readme.replace(markers, (_, open, close) => `${open}\n${table}\n${close}`));
 
 for (const [theme, c] of Object.entries(themes)) for (const [size, draw] of Object.entries({ desktop, mobile })) {
 	const [w, h, body] = draw(c);
 	writeFileSync(new URL(`assets/profile/${size}-${theme}.svg`, root), `<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
 <title id="t">${esc(data.name)}: open-source tools and the Chain of Thought podcast, as of ${day(data.asOf, true)}</title>
 <style>${font}text{font-family:F,system-ui,sans-serif;font-variant-numeric:tabular-nums}</style>
-<defs><linearGradient id="stage" x2="0" y2="1"><stop stop-color="#2a0612"/><stop offset=".6" stop-color="#7d1524"/><stop offset="1" stop-color="#b52a35"/></linearGradient>
-<linearGradient id="veil"><stop offset=".35" stop-color="#430917" stop-opacity=".9"/><stop offset="1" stop-color="#430917" stop-opacity="0"/></linearGradient>
+<defs><linearGradient id="stage"><stop stop-color="#8f1a29"/><stop offset="1" stop-color="#4a0b19"/></linearGradient>
 <linearGradient id="card" x2=".6" y2="1"><stop stop-color="#8f1a29"/><stop offset=".55" stop-color="#5e0f1d"/><stop offset="1" stop-color="#2a0612"/></linearGradient>
-<linearGradient id="moon" x2="0" y2="1"><stop stop-color="#ffe88f"/><stop offset=".6" stop-color="#ffd84d"/><stop offset="1" stop-color="#f59a3c"/></linearGradient>
-<radialGradient id="glow"><stop offset=".4" stop-color="#ffb347" stop-opacity=".42"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
 <linearGradient id="area" x2="0" y2="1"><stop stop-color="${c.accent}" stop-opacity=".3"/><stop offset="1" stop-color="${c.accent}" stop-opacity=".02"/></linearGradient>
 <clipPath id="page"><rect width="${w}" height="${h}" rx="16"/></clipPath></defs>
 <g clip-path="url(#page)"><rect width="${w}" height="${h}" fill="${c.paper}"/>${body}</g></svg>\n`);

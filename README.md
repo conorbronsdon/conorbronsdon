@@ -11,16 +11,26 @@
 
 I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme), a podcast where the people building AI infrastructure, agents and evals walk through what they're actually shipping. I also build open-source tools for people who work with AI agents. Most of them started as tooling for the show.
 
-## Start here
+## What I'm building
 
-| | |
-| --- | --- |
-| 🎙️ **Listen** | [Chain of Thought](https://chainofthought.show/podcast/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): new episodes weekly on [YouTube](https://www.youtube.com/@ChainOfThoughtAI), [Apple](https://podcasts.apple.com/us/podcast/chain-of-thought-ai-agents-infrastructure-engineering/id1776879655) and [Spotify](https://open.spotify.com/show/4axe6uydH3PT0Fy1jemjFT) |
-| 🔌 **Ask the show** | [chain-of-thought-podcast-mcp](https://github.com/conorbronsdon/chain-of-thought-podcast-mcp): search and cite every episode transcript from your agent. No login. |
-| ✍️ **Write like a human** | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) [![stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&label=%E2%98%85&labelColor=1b1712&color=2233ff)](https://github.com/conorbronsdon/avoid-ai-writing): audit and rewrite AI writing patterns, or [check a draft in your browser](https://chainofthought.show/ai-writing/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme) |
-| 🧠 **Give agents memory** | [agent-context-os](https://github.com/conorbronsdon/agent-context-os): identity, decisions and handoffs in reviewable Markdown, shared across coding agents |
+<!-- projects:start -->
+| Project | What it does | Stars |
+| --- | --- | ---: |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). | 7,104 |
+| [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. | 58 |
+| [gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) | Give an agent access to Google Workspace. | 14 |
+| [demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill) | Add a demo GIF to any README. | 10 |
+| [write-like-me](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. | 7 |
+| [context-drift](https://github.com/conorbronsdon/context-drift) | Catch copied facts, stale skills and oversized instruction files before your agents read them. | 4 |
+| [repo-audit](https://github.com/conorbronsdon/repo-audit) | For every claim that something is blocked or guaranteed, find the mechanism behind it and grade it. | 4 |
+| [tendmemory](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). | 2 |
+<!-- projects:end -->
+
+More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): the podcast MCP servers, more agent skills, creator tools, archived Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
 
 ## Chain of Thought
+
+New episodes weekly on [YouTube](https://www.youtube.com/@ChainOfThoughtAI), [Apple](https://podcasts.apple.com/us/podcast/chain-of-thought-ai-agents-infrastructure-engineering/id1776879655) and [Spotify](https://open.spotify.com/show/4axe6uydH3PT0Fy1jemjFT).
 
 **Featured episode**
 
@@ -34,20 +44,6 @@ The show's tooling is public too:
 - [podcast-benchmark](https://github.com/conorbronsdon/podcast-benchmark): compare any podcast with its peers on cadence, transcripts and feed hygiene, using only public data.
 - Podcast analytics over MCP: [op3-mcp](https://github.com/conorbronsdon/op3-mcp), [apple-podcasts-mcp](https://github.com/conorbronsdon/apple-podcasts-mcp), [yt-analytics-mcp](https://github.com/conorbronsdon/yt-analytics-mcp), [gsc-mcp](https://github.com/conorbronsdon/gsc-mcp) and [podcastindex-mcp](https://github.com/conorbronsdon/podcastindex-mcp).
 - [postlint-mcp](https://github.com/conorbronsdon/postlint-mcp): check a social post against each platform's real character limits.
-
-## What I'm building
-
-| | Project | What it does |
-| --- | --- | --- |
-| Context & memory | [agent-context-os](https://github.com/conorbronsdon/agent-context-os) | Keep identity, projects, decisions and session handoffs in reviewable Markdown, shared across Claude Code, Codex and other coding agents. Backed by Git. |
-| | [tendmemory](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). |
-| | [agent-memory-kit](https://github.com/conorbronsdon/agent-memory-kit) | A read-only curator that finds rot and contradictions in agent memory and proposes evidence-cited diffs you review. |
-| Check & prove | [context-drift](https://github.com/conorbronsdon/context-drift) | Keep files your agents read true - copied-fact drift, stale vendored skills, and AGENTS.md / CLAUDE.md / MEMORY.md content past a runtime's load limit.  |
-| | [repo-audit](https://github.com/conorbronsdon/repo-audit) | For every claim that something is blocked or guaranteed, find the mechanism and grade it Enforced, Advisory or Guidance. |
-| Write & publish | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). |
-| | [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. |
-
-More at [conorbronsdon.com/builds](https://conorbronsdon.com/builds?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=profile-readme): MCP servers ([gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) and the podcast servers), agent skills such as [demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill), writing and creator tools, archived Mojo libraries, and a few things built for fun. I also keep [ai-angels](https://github.com/conorbronsdon/ai-angels), a community list of active AI angels.
 
 ## About me
 
