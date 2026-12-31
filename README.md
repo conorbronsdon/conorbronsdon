@@ -3,7 +3,7 @@
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/profile/mobile-dark.svg" />
   <source media="(max-width: 620px)" srcset="assets/profile/mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/desktop-dark.svg" />
-  <img alt="Conor Bronsdon. I host Chain of Thought and build open-source tools for AI agents. The tools it lists are linked below." src="assets/profile/desktop-light.svg" width="100%" />
+  <img alt="Conor Bronsdon. I host Chain of Thought and build open-source tools for AI agents. Most of the tools it lists are linked below." src="assets/profile/desktop-light.svg" width="100%" />
 </picture>
 </a>
 
