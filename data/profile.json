@@ -6,7 +6,7 @@
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7373,
+    "total": 7374,
     "repos": 67,
     "history": [
       [
@@ -79,7 +79,7 @@
       ],
       [
         "2026-12-31",
-        7373
+        7374
       ]
     ]
   },
@@ -192,7 +192,7 @@
     {
       "name": "avoid-ai-writing",
       "does": "Find and rewrite AI writing patterns",
-      "stars": 7124,
+      "stars": 7125,
       "npm": 29882,
       "icon": "pen",
       "history": [
@@ -254,7 +254,7 @@
         ],
         [
           "2026-12-31",
-          7124
+          7125
         ]
       ],
       "package": "avoid-ai-writing-detector"
