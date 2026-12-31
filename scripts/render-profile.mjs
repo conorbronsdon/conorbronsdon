@@ -30,7 +30,7 @@ const icons = {
 	mail: '<path d="M3.500 5.500h17v13h-17ZM3.500 6.500l8.500 7 8.500-7"/>',
 	grid: '<path d="M4 4h6.500v6.500H4ZM13.500 4H20v6.500h-6.500ZM4 13.500h6.500V20H4ZM13.500 13.500H20V20h-6.500Z"/>',
 	layers: '<path d="M12 3.500l8.500 4.500-8.500 4.500L3.500 8ZM3.500 12l8.500 4.500 8.500-4.500M3.500 16l8.500 4.500 8.500-4.500"/>',
-	film: '<path d="M3.500 5h17v14h-17ZM10 9l5 3-5 3Z"/>',
+	branch: '<path d="M7 8.500v7M17 10.500c0 4-10 1.500-10 5M9.500 6a2.500 2.500 0 1 1-5 0a2.500 2.500 0 1 1 5 0ZM9.500 18a2.500 2.500 0 1 1-5 0a2.500 2.500 0 1 1 5 0ZM19.500 8a2.500 2.500 0 1 1-5 0a2.500 2.500 0 1 1 5 0Z"/>',
 };
 const icon = (name, x, y, c) => `<rect x="${x}" y="${y}" width="40" height="40" rx="10" fill="${c.tile}"/><g transform="translate(${x + 8} ${y + 8})" fill="none" stroke="${c.accent}" stroke-width="1.800" stroke-linejoin="round" stroke-linecap="round">${icons[name]}</g>`;
 
