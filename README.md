@@ -3,7 +3,7 @@
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/profile/mobile-dark.svg" />
   <source media="(max-width: 620px)" srcset="assets/profile/mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/desktop-dark.svg" />
-  <img alt="Conor Bronsdon. I host Chain of Thought and build open-source tools for AI agents. The tools it lists are linked below." src="assets/profile/desktop-light.svg" width="100%" />
+  <img alt="Conor Bronsdon. I host Chain of Thought and build open-source tools for AI agents. Most of the tools it lists are linked below." src="assets/profile/desktop-light.svg" width="100%" />
 </picture>
 </a>
 
@@ -17,7 +17,6 @@ I host [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_med
 | --- | --- |
 | ✍️ **[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/avoid-ai-writing) | Audit and rewrite AI writing patterns. Also a [Chrome extension](https://chromewebstore.google.com/detail/avoid-ai-writing/blgifnkgdfbihjjclpddmjlnidbdihhl) and an [MCP server](https://github.com/conorbronsdon/avoid-ai-writing-mcp). |
 | 📬 **[substack-mcp](https://github.com/conorbronsdon/substack-mcp)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/substack-mcp?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/substack-mcp) | Work on Substack drafts, Notes and analytics from an agent. |
-| 🎬 **[demo-gif-skill](https://github.com/conorbronsdon/demo-gif-skill)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/demo-gif-skill?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/demo-gif-skill) | Add a demo GIF to any README. |
 | 🗣️ **[write-like-me](https://github.com/conorbronsdon/write-like-me)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/write-like-me?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/write-like-me) | Build a voice profile from your own writing, then check drafts against it. |
 | 🌱 **[tendmemory](https://github.com/conorbronsdon/tendmemory)**<br>[![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/tendmemory?style=flat&logo=github&label=stars&labelColor=2a0612&color=a8202f)](https://github.com/conorbronsdon/tendmemory) | Agent memory that rereads the source before it answers, and expires what it can't check. Early alpha. [Try it in your browser](https://tendmemory.com/). |
 

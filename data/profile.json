@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "name": "Conor Bronsdon",
   "tagline": [
     "I host Chain of Thought and build",
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7365,
-    "repos": 65,
+    "total": 7373,
+    "repos": 67,
     "history": [
       [
         "2026-07-08",
@@ -76,6 +76,10 @@
       [
         "2026-12-30",
         7365
+      ],
+      [
+        "2026-12-31",
+        7373
       ]
     ]
   },
@@ -188,7 +192,7 @@
     {
       "name": "avoid-ai-writing",
       "does": "Find and rewrite AI writing patterns",
-      "stars": 7119,
+      "stars": 7124,
       "npm": 29882,
       "icon": "pen",
       "history": [
@@ -247,6 +251,10 @@
         [
           "2026-12-30",
           7119
+        ],
+        [
+          "2026-12-31",
+          7124
         ]
       ],
       "package": "avoid-ai-writing-detector"
@@ -313,9 +321,82 @@
         [
           "2026-12-30",
           58
+        ],
+        [
+          "2026-12-31",
+          58
         ]
       ],
       "package": "@conorbronsdon/substack-mcp"
+    },
+    {
+      "name": "agent-context-os",
+      "does": "Portable context for coding agents",
+      "stars": 36,
+      "npm": null,
+      "icon": "branch",
+      "history": [
+        [
+          "2026-08-01",
+          10
+        ],
+        [
+          "2026-08-10",
+          10
+        ],
+        [
+          "2026-08-20",
+          11
+        ],
+        [
+          "2026-09-07",
+          22
+        ],
+        [
+          "2026-09-14",
+          23
+        ],
+        [
+          "2026-10-05",
+          28
+        ],
+        [
+          "2026-10-26",
+          29
+        ],
+        [
+          "2026-11-02",
+          29
+        ],
+        [
+          "2026-11-30",
+          35
+        ],
+        [
+          "2026-12-12",
+          36
+        ],
+        [
+          "2026-12-19",
+          36
+        ],
+        [
+          "2026-12-23",
+          36
+        ],
+        [
+          "2026-12-29",
+          36
+        ],
+        [
+          "2026-12-30",
+          36
+        ],
+        [
+          "2026-12-31",
+          36
+        ]
+      ]
     },
     {
       "name": "gws-mcp-server",
@@ -379,79 +460,18 @@
         [
           "2026-12-30",
           14
+        ],
+        [
+          "2026-12-31",
+          14
         ]
       ],
       "package": "gws-mcp-server"
     },
     {
-      "name": "demo-gif-skill",
-      "does": "Add a demo GIF to any README",
-      "stars": 10,
-      "npm": null,
-      "icon": "film",
-      "history": [
-        [
-          "2026-08-01",
-          2
-        ],
-        [
-          "2026-08-10",
-          3
-        ],
-        [
-          "2026-08-20",
-          4
-        ],
-        [
-          "2026-09-07",
-          7
-        ],
-        [
-          "2026-09-14",
-          7
-        ],
-        [
-          "2026-10-05",
-          7
-        ],
-        [
-          "2026-10-26",
-          9
-        ],
-        [
-          "2026-11-02",
-          9
-        ],
-        [
-          "2026-11-30",
-          9
-        ],
-        [
-          "2026-12-12",
-          9
-        ],
-        [
-          "2026-12-19",
-          10
-        ],
-        [
-          "2026-12-23",
-          10
-        ],
-        [
-          "2026-12-29",
-          10
-        ],
-        [
-          "2026-12-30",
-          10
-        ]
-      ]
-    },
-    {
       "name": "write-like-me",
       "does": "Teach an agent your writing habits",
-      "stars": 9,
+      "stars": 10,
       "icon": "layers",
       "history": [
         [
@@ -477,6 +497,10 @@
         [
           "2026-12-30",
           9
+        ],
+        [
+          "2026-12-31",
+          10
         ]
       ]
     }
@@ -491,8 +515,8 @@
       "Modular"
     ],
     [
-      "svix.svg",
-      "Svix"
+      "opik.svg",
+      "Opik"
     ],
     [
       "phoenix.png",
@@ -507,8 +531,8 @@
       "Remotion"
     ],
     [
-      "pinepods.png",
-      "PinePods"
+      "buzz.svg",
+      "Buzz"
     ],
     [
       "agntcy.svg",
