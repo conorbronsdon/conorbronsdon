@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "name": "Conor Bronsdon",
   "tagline": [
     "I host Chain of Thought and build",
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7365,
-    "repos": 65,
+    "total": 7373,
+    "repos": 67,
     "history": [
       [
         "2026-07-08",
@@ -76,6 +76,10 @@
       [
         "2026-12-30",
         7365
+      ],
+      [
+        "2026-12-31",
+        7373
       ]
     ]
   },
@@ -188,7 +192,7 @@
     {
       "name": "avoid-ai-writing",
       "does": "Find and rewrite AI writing patterns",
-      "stars": 7119,
+      "stars": 7124,
       "npm": 29882,
       "icon": "pen",
       "history": [
@@ -247,6 +251,10 @@
         [
           "2026-12-30",
           7119
+        ],
+        [
+          "2026-12-31",
+          7124
         ]
       ],
       "package": "avoid-ai-writing-detector"
@@ -312,6 +320,10 @@
         ],
         [
           "2026-12-30",
+          58
+        ],
+        [
+          "2026-12-31",
           58
         ]
       ],
@@ -379,6 +391,10 @@
         [
           "2026-12-30",
           36
+        ],
+        [
+          "2026-12-31",
+          36
         ]
       ]
     },
@@ -444,6 +460,10 @@
         [
           "2026-12-30",
           14
+        ],
+        [
+          "2026-12-31",
+          14
         ]
       ],
       "package": "gws-mcp-server"
@@ -451,7 +471,7 @@
     {
       "name": "write-like-me",
       "does": "Teach an agent your writing habits",
-      "stars": 9,
+      "stars": 10,
       "icon": "layers",
       "history": [
         [
@@ -477,6 +497,10 @@
         [
           "2026-12-30",
           9
+        ],
+        [
+          "2026-12-31",
+          10
         ]
       ]
     }
