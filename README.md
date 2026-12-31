@@ -37,6 +37,7 @@ The show's tooling is public too:
 
 - [chain-of-thought-podcast-mcp](https://github.com/conorbronsdon/chain-of-thought-podcast-mcp): search and cite indexed episode transcripts. Point any MCP client at `https://mcp.chainofthought.show/mcp`.
 - [podcast-benchmark](https://github.com/conorbronsdon/podcast-benchmark): compare any podcast with its peers on cadence, transcripts and feed hygiene, using only public data.
+- [recue](https://github.com/conorbronsdon/recue): fix chapter, transcript and show-note times after an episode's audio changes.
 - Podcast analytics over MCP: [op3-mcp](https://github.com/conorbronsdon/op3-mcp), [apple-podcasts-mcp](https://github.com/conorbronsdon/apple-podcasts-mcp), [yt-analytics-mcp](https://github.com/conorbronsdon/yt-analytics-mcp), [gsc-mcp](https://github.com/conorbronsdon/gsc-mcp) and [podcastindex-mcp](https://github.com/conorbronsdon/podcastindex-mcp).
 - [postlint-mcp](https://github.com/conorbronsdon/postlint-mcp): check a social post against each platform's real character limits.
 
