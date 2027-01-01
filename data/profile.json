@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "name": "Conor Bronsdon",
   "tagline": [
     "I host Chain of Thought and build",
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7388,
+    "total": 7398,
     "repos": 67,
     "history": [
       [
@@ -80,6 +80,10 @@
       [
         "2026-12-31",
         7388
+      ],
+      [
+        "2027-01-01",
+        7398
       ]
     ]
   },
@@ -193,7 +197,7 @@
     {
       "name": "avoid-ai-writing",
       "does": "Find and rewrite AI writing patterns",
-      "stars": 7132,
+      "stars": 7136,
       "npm": 29594,
       "icon": "pen",
       "history": [
@@ -256,6 +260,10 @@
         [
           "2026-12-31",
           7132
+        ],
+        [
+          "2027-01-01",
+          7136
         ]
       ],
       "package": "avoid-ai-writing-detector"
@@ -325,6 +333,10 @@
         ],
         [
           "2026-12-31",
+          58
+        ],
+        [
+          "2027-01-01",
           58
         ]
       ],
@@ -396,6 +408,10 @@
         [
           "2026-12-31",
           36
+        ],
+        [
+          "2027-01-01",
+          36
         ]
       ]
     },
@@ -465,6 +481,10 @@
         [
           "2026-12-31",
           14
+        ],
+        [
+          "2027-01-01",
+          14
         ]
       ],
       "package": "gws-mcp-server"
@@ -501,6 +521,10 @@
         ],
         [
           "2026-12-31",
+          10
+        ],
+        [
+          "2027-01-01",
           10
         ]
       ]
