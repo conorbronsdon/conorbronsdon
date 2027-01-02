@@ -1,12 +1,12 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "name": "Conor Bronsdon",
   "tagline": [
     "I host Chain of Thought and build",
     "open-source tools for AI agents."
   ],
   "stars": {
-    "total": 7402,
+    "total": 7412,
     "repos": 67,
     "history": [
       [
@@ -84,6 +84,10 @@
       [
         "2027-01-01",
         7402
+      ],
+      [
+        "2027-01-02",
+        7412
       ]
     ]
   },
@@ -197,8 +201,8 @@
     {
       "name": "avoid-ai-writing",
       "does": "Find and rewrite AI writing patterns",
-      "stars": 7138,
-      "npm": 29232,
+      "stars": 7143,
+      "npm": 28622,
       "icon": "pen",
       "history": [
         [
@@ -264,6 +268,10 @@
         [
           "2027-01-01",
           7138
+        ],
+        [
+          "2027-01-02",
+          7143
         ]
       ],
       "package": "avoid-ai-writing-detector"
@@ -272,7 +280,7 @@
       "name": "substack-mcp",
       "does": "Draft and measure Substack from an agent",
       "stars": 58,
-      "npm": 11095,
+      "npm": 10972,
       "icon": "mail",
       "history": [
         [
@@ -337,6 +345,10 @@
         ],
         [
           "2027-01-01",
+          58
+        ],
+        [
+          "2027-01-02",
           58
         ]
       ],
@@ -412,6 +424,10 @@
         [
           "2027-01-01",
           36
+        ],
+        [
+          "2027-01-02",
+          36
         ]
       ]
     },
@@ -419,7 +435,7 @@
       "name": "gws-mcp-server",
       "does": "Google Workspace for agents",
       "stars": 14,
-      "npm": 2164,
+      "npm": 2123,
       "icon": "grid",
       "history": [
         [
@@ -485,6 +501,10 @@
         [
           "2027-01-01",
           14
+        ],
+        [
+          "2027-01-02",
+          14
         ]
       ],
       "package": "gws-mcp-server"
@@ -525,6 +545,10 @@
         ],
         [
           "2027-01-01",
+          10
+        ],
+        [
+          "2027-01-02",
           10
         ]
       ]
